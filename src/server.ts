@@ -13,8 +13,6 @@ export function createServer() {
   const server = new McpServer({
     name: "hello-world",
     version: "1.0.0",
-    // Debug handler for incoming method calls
-    debug: true,
   });
 
   // Add a static resource
